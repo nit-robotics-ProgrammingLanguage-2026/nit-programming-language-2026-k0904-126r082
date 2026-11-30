@@ -1,1 +1,5 @@
-# 1行に「入力 期待出力」を書く（5組）。
+tOkYo2026 ToKyO2026
+RoboT_7 rOBOt_7
+a1B2c3 A1b2C3
+XYZabc xyzABC
+9-+=? 9-+=?
