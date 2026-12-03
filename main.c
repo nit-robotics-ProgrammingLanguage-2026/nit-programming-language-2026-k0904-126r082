@@ -1,2 +1,33 @@
+
 #include <stdio.h>
-int main(void){char s[100];scanf("%s",s);for(int i=0;s[i]!='\0';i++){if(s[i]>='a'&&s[i]<='z')s[i]-=32;else if(s[i]>='A'&&s[i]<='Z')s[i]+=32;}printf("%s",s);return 0;}
+
+int main(void)
+{
+    char message[100];
+    int position = 0;
+
+    if (scanf("%99s", message) != 1)
+        return 0;
+
+    while (message[position] != '\0')
+    {
+        char current = message[position];
+
+        // 英小文字の場合は大文字へ変換する
+        if (current >= 'a' && current <= 'z')
+        {
+            message[position] = current - ('a' - 'A');
+        }
+        // 英大文字の場合は小文字へ変換する
+        else if (current >= 'A' && current <= 'Z')
+        {
+            message[position] = current + ('a' - 'A');
+        }
+
+        position++;
+    }
+
+    printf("%s\n", message);
+
+    return 0;
+}
